@@ -19,24 +19,24 @@ split = "#4E504C"
 
 ansi = [
   "#0F120F",
-  "#9A6B6B",
-  "#90976B",
+  "#A07868",
+  "#7F8660",
   "#A09360",
-  "#8A8493",
-  "#876f7f",
-  "#7C9173",
+  "#929087",
+  "#927D8F",
+  "#9D8B73",
   "#A8AFA6",
 ]
 
 brights = [
-  "#262F26",
-  "#B08585",
-  "#959878",
+  "#6F7B6F",
+  "#B88E7B",
+  "#838A6B",
   "#BCAE76",
-  "#A39DAC",
-  "#947e8d",
-  "#94A58A",
-  "#c3cdc0",
+  "#ADAAA0",
+  "#998498",
+  "#B8A388",
+  "#C3CDC0",
 ]
 
 [colors.tab_bar]
@@ -44,7 +44,7 @@ background = "#181D1A"
 
 [colors.tab_bar.active_tab]
 bg_color = "#0F120F"
-fg_color = "#90976B"
+fg_color = "#7F8660"
 intensity = "Normal"
 underline = "None"
 italic = false
